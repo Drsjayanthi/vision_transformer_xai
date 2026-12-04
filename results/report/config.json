@@ -1,0 +1,21 @@
+{
+  "dataset": "UC Merced Land Use",
+  "data_dir": "D:\\SJ\\UVMDATA\\UCMerced_LandUse\\UCMerced_landuse",
+  "num_classes": 21,
+  "train_ratio": 0.7,
+  "val_ratio": 0.15,
+  "test_ratio": 0.15,
+  "img_size": 224,
+  "batch_size": 32,
+  "num_workers": 4,
+  "epochs": 40,
+  "optimizer": "AdamW",
+  "lr": 0.0001,
+  "weight_decay": 0.0001,
+  "scheduler": "Warmup + CosineAnnealing",
+  "warmup_epochs": 3,
+  "early_stop_pat": 8,
+  "early_stop_delta": 0.0001,
+  "seed": 42,
+  "model_name": "ViT-B/16 (ImageNet-1K pretrained)"
+}
